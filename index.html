@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Turnurile din Hanoi</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<div class="flex-container">		
+		<div class="screen">
+			<p class="title">Turnurile din Hanoi <span id="restart">Restart</span></p>
+			<div class="controls">
+				<span>Număr de discuri: </span>
+				<select id="number-of-disks">
+					<option value="3">3</option>
+					<option value="4">4</option>
+					<option value="5">5</option>
+					<option value="6">6</option>
+					<option value="7">7</option>
+					<option value="8">8</option>
+				</select>
+			</div>
+			<div id="instructions">
+				Instrucțiuni
+				<pre>impar: A<->C, A<->B, B<->C</pre>
+				<pre>     par: A<->B, A<->C, B<->C</pre>
+			</div>
+			<div id="win-display">Felicitări, ai câștigat!</div>
+			<div class="towers">
+				<div class="tower" id="tower1">
+					<img src="images/tower.png">
+					<div class="slot slot1"></div>
+					<div class="slot slot2"></div>
+					<div class="slot slot3"></div>
+					<div class="slot slot4"></div>
+					<div class="slot slot5"></div>
+					<div class="slot slot6"><div class="disk disk1" data-size="1"></div></div>
+					<div class="slot slot7"><div class="disk disk2" data-size="2"></div></div>
+					<div class="slot slot8"><div class="disk disk3" data-size="3"></div></div>
+				</div>
+				<div class="tower" id="tower2">
+					<img src="images/tower.png">
+					<div class="slot slot1"></div>
+					<div class="slot slot2"></div>
+					<div class="slot slot3"></div>
+					<div class="slot slot4"></div>
+					<div class="slot slot5"></div>
+					<div class="slot slot6"></div>
+					<div class="slot slot7"></div>
+					<div class="slot slot8"></div>
+				</div>
+				<div class="tower" id="tower3">
+					<img src="images/tower.png">
+					<div class="slot slot1"></div>
+					<div class="slot slot2"></div>
+					<div class="slot slot3"></div>
+					<div class="slot slot4"></div>
+					<div class="slot slot5"></div>
+					<div class="slot slot6"></div>
+					<div class="slot slot7"></div>
+					<div class="slot slot8"></div>
+				</div>
+			</div>
+		</div>
+	</div>
+<script type="text/javascript" src="script.js"></script>
+</body>
+</html>
